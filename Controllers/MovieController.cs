@@ -61,7 +61,7 @@ namespace MovieAPI.Controllers
                 LEFT OUTER JOIN UserSnapshot us ON cr.createdBy = us.UserId
                 WHERE m.id = @id";
 
-            //Create a trail
+            //Create a Movie
             Movie ? movie = null;
             // Fetch all trails from database. <Table 1, Table 2, Table 3, Table 4, Table 5, Output>
             await _db.QueryAsync<Movie, Genre, AudienceRating, CriticReview, UserSnaphot, Movie>(
